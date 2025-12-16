@@ -1,0 +1,9 @@
+{
+  "ClientSettings": {
+    "ClientId": "client_alpha",
+    "ApiUrl": "https://postman-echo.com/basic-auth",
+    "Username": "postman",
+    "Password": "password",
+    "KafkaTopic": "ingestion-topic"
+  }
+}
